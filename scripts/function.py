@@ -189,6 +189,8 @@ def create_YonhMiuk_IPA_table(table, rules, save=False):
                 ghop = "u" + IPA
             elif index in rules["tongx"]["二"]:
                 ghop = "o" + IPA[1:]
+                if index in ["r", "t"]: # 庚/耕二合
+                    ghop = "o" + IPA
             elif index in rules["tongx"]["三"]:
                 ghop = IPA[:2]+"u"+IPA[2:]
             else:
@@ -203,16 +205,23 @@ def create_YonhMiuk_IPA_table(table, rules, save=False):
         elif IPA[-1] == "ŋ":
             njip = IPA[:-1] + "k"
             njip_ghop = ghop[:-1] + "k"
-        # 以入聲音標覆蓋
-        if type(IPA_table.loc[index, "D"]) == str:
-            IPA_table.loc[index, "D"] = njip
-        if type(IPA_table.loc[index, "L"]) == str:
-            IPA_table.loc[index, "L"] = njip_ghop
-        # 以合口韻的音標覆蓋
-        for i in range(3):
-            if type(IPA_table.loc[index, rules["ho"]["合"][i]]) == str:
-                if type(IPA_table.loc[index, rules["ho"]["開"][i]]) == str:
-                    IPA_table.loc[index, rules["ho"]["合"][i]] = ghop
+        else:
+            njip, njip_ghop = "", ""
+        # 以音標覆蓋
+        for j in rules["ho"]["開"] + rules["ho"]["合"]:
+            if type(IPA_table.loc[index, j]) == str:
+                # 開口韻
+                if j in rules["ho"]["開"]:
+                    IPA_table.loc[index, j] = IPA
+                    # 入聲
+                    if j == "D":
+                        IPA_table.loc[index, j] = njip
+                # 合口韻
+                else:
+                    IPA_table.loc[index, j] = ghop
+                    # 入聲
+                    if j in ["L", "P"]:
+                        IPA_table.loc[index, j] = njip_ghop
     # 眞部特殊合口韻音標
     for i in range(3):
         IPA_table.loc["V", ["M", "N", "P"][i]] = IPA_table.loc["V", ["I", "J", "L"][i]]
