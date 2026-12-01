@@ -254,7 +254,7 @@
     "m": {
         "A": "ya",
         "I": "yua",
-        "J": "yax"
+        "J": "yuax"
     },
     "n": {
         "A": "ea",
@@ -294,10 +294,10 @@
         "B": "engx",
         "C": "engq",
         "D": "ek",
-        "I": "ong",
-        "J": "ongx",
-        "K": "ongq",
-        "L": "ok"
+        "I": "oeng",
+        "J": "oengx",
+        "K": "oengq",
+        "L": "oek"
     },
     "s": {
         "A": "yeng",
@@ -314,10 +314,10 @@
         "B": "engx",
         "C": "engq",
         "D": "ek",
-        "I": "ong",
-        "J": "ongx",
-        "K": "ongq",
-        "L": "ok"
+        "I": "oeng",
+        "J": "oengx",
+        "K": "oengq",
+        "L": "oek"
     },
     "u": {
         "A": "yeng",

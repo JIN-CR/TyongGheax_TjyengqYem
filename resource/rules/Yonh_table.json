@@ -1,5 +1,5 @@
 {
-  "copyright": ["JIN.C-R@outlook.com", "PekJyang@outlook.com"],
+  "copyright": ["JIN.CR@outlook.com", "PekJyang@outlook.com"],
   "replace": {
     "doubleMiuk": ["東", "麻", "庚"],
     "sameMiuk": { "眞": "諄", "寒": "桓", "歌": "戈" },

@@ -39,24 +39,24 @@ TyongGheax-TjyengqYem
 │   │   ├── YonhMiuk_IPA.csv
 │   │   └── YonhMiuk.csv
 │   ├── raw/
-│   │   ├── qieyun@0.13.4/			# 文本來源於 qieyun-js 項目中所提及鏈接
+│   │   ├── qieyun@0.13.4/          # 文本來源於 qieyun-js 項目中所提及鏈接
 │   │   │   ├── index.js
 │   │   │   ├── qieyun@0.13.4.js
 │   │   │   └── qieyun@0.13.4.txt
-│   │   └── YonhMiuk.txt			# 韻目表，來源於“韻典網”
+│   │   └── YonhMiuk.txt            # 韻目表，來源於“韻典網”
 │   ├── rules/
-│   │   ├── revise.json				# 針對切韻文本的修正設定
-│   │   └── Yonh_table.json			# 針對韻母表格的修正設定
+│   │   ├── revise.json             # 針對切韻文本的修正設定
+│   │   └── Yonh_table.json         # 針對韻母表格的修正設定
 │   └── settings/
-│       ├── Latinisation.json		# 拉丁化設定
-│       ├── SjengMux.json			# 聲母設定
-│       └── YonhMiuk.json			# 韻母設定
+│       ├── Latinisation.json       # 拉丁化設定
+│       ├── SjengMux.json           # 聲母設定
+│       └── YonhMiuk.json           # 韻母設定
 ├── scripts/
 │   ├── function.py
 │   ├── run.py
 │   └── runMySQL.py
 ├── .gitignore
-├── KuangxGhyueenq.json				# 整合後的最終文本數據
+├── KuangxGhyueenq.json             # 整合後的最終文本數據
 ├── README.md
 └── requirements.txt
 ```
@@ -81,3 +81,10 @@ TyongGheax-TjyengqYem
 <!-- [GitHub@Sêkai Zhou](https://github.com/syimyuzya)：
 
 - [有女同車《〈廣韻〉全字表》原表](https://github.com/syimyuzya/guangyun0704) -->
+
+<!-- TODO:
+| 原書韻目 → 陳新雄主張的音類 | 小韻與反切             | 涉及字頭       |
+| --------------------------- | ---------------------- | -------------- |
+| 上十七準 → 上十六軫         | 興腎切、鉏紖切、珍忍切 | 脪、㾙；濜；屒 |
+| 上二十四緩 → 上二十三旱     | 奴但切                 | 攤             |
+| 去三十三線 → 去三十二霰     | 方見切                 | 徧、遍         | -->
